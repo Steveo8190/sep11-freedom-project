@@ -18,21 +18,21 @@
 ### 11 /9 /2026:
 * Goal: practise small 2D movement, not build the game.
 Websites: [p5play sprites](https://p5play.org/learn/sprite.html), [p5play input](https://p5play.org/learn/input_devices.html), [MDN 2D collision detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)
-* Videos: [Coding Train p5.js playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV), [search: p5play movement tutorial](https://www.youtube.com/results?search_query=p5play+movement+tutorial)
+* Videos: [Coding Train p5.js playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV), [p5play tutorial](https://www.youtube.com/watch?v=cPTrLLdCX-Y)
 * Did: copied the p5play sprite examples, moved a sprite with arrow keys, read about 2D collision checks.
 * Problem: Matter.js looked nicer for driving, but q5play was far quicker to learn.
 * Next: practise car movement and pickup logic in q5play only.
 ### 11 /24 /2026:
 - Goal: stop splitting time between libraries, drop Matter.js, and go back to q5play fundamentals.
 - Websites: [p5play Learn](https://p5play.org/learn/), [p5play sprites](https://p5play.org/learn/sprite.html), [p5 editor](https://editor.p5js.org/)
-- Videos: [search: p5play for beginners](https://www.youtube.com/results?search_query=p5play+for+beginners), [search: p5play basics tutorial](https://www.youtube.com/results?search_query=p5play+basics+tutorial)
+- Videos: [p5play for beginners](https://www.youtube.com/watch?v=IQmFqhZ11K8), [p5play basics tutorial](https://www.youtube.com/watch?v=8j0UDiN7my4&list=PLglp04UYZK_PrN6xWo_nJ-8kzyXDyFUwi)
 - Did: worked through the p5play Learn pages from the start — canvas, one sprite, colour, position. No physics, no game logic.
 - Problem: easy to skip ahead and get lost; had to slow down.
 - Next: add input and movement.
 ###  11/ 31/2026:
 - Goal: step up one level at a time, using only the JavaScript I know (variables, arrays, loops, functions, conditionals), still practice code.
 - Websites: [p5play input](https://p5play.org/learn/input_devices.html), [p5play camera](https://p5play.org/learn/camera.html), [p5play collisions](https://p5play.org/learn/collision.html), [p5play Learn](https://p5play.org/learn/)
-- Videos: [search: p5play camera follow](https://www.youtube.com/results?search_query=p5play+camera+follow), [search: p5play for beginners](https://www.youtube.com/results?search_query=p5play+for+beginners)
+- Videos: [p5play camera follow](https://www.youtube.com/watch?v=l-uSAAgztx4), [p5play for beginners](https://www.youtube.com/watch?v=ZQ23FHfgA0A&t=178s)
 - Did: moved from one sprite to keyboard control, then a loop that creates 5 notes into an array, then a following camera, then pickup on overlap. Practice sketch only.[example](https://jsbin.com/rucuzozoni/edit?js,console)
 - Problem: notes got collected twice until I used a `collected` flag; array was easier to loop through than single sprites.
 - Next: hardest practice step — spawning notes over time and restarting cleanly.
